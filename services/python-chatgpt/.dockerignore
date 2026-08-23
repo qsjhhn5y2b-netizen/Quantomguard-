@@ -1,0 +1,18 @@
+# Ignore Python artifacts and local environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+*.egg
+.git
+.DS_Store
+
+# Docker artifacts
+docker-compose.override.yml
